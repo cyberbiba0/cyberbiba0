@@ -1,5 +1,5 @@
 #  About Me:
-🔭 I’m currently working on Digital Forensics labs and practicing penetration testing on Kali Linux 🐉<br> I’m currently learning Offensive Security, Ethical Hacking, Linux internals, and Web Development to better read source code 🌐<br> Sometimes I feel like a kid who accidentally wandered into a VIP room full of tech giants,but I’m determined to master it all and leave my mark! <br>
+🔭 I’m currently learning Offensive Security, Python, Digital Forensics, Ethical Hacking, Linux internals, and Web Development to better read source code 🌐<br> Sometimes I feel like a kid who accidentally wandered into a VIP room full of tech giants,but I’m determined to master it all and leave my mark!
 
 
 # 💻 Tech Stack:
