@@ -1,5 +1,5 @@
-# 💫 About Me:
-🔭 I’m currently working on Digital Forensics labs and practicing penetration testing on Kali Linux 🐉<br>👯 I’m looking to collaborate on beginner-friendly Open Source projects and Python automation scripts 🐍<br>🤝 I’m looking for help with advanced web exploitation techniques and writing clean, efficient security tools 🛠️<br>🌱 I’m currently learning Offensive Security, Ethical Hacking, Linux internals, and Web Development to better read source code 🌐<br>💬 Ask me about Kali Linux tools, TryHackMe labs, or my first Open Source contribution! 🔍<br>⚡ Fun fact: Sometimes I feel like a kid who accidentally wandered into a VIP room full of tech giants,but I’m determined to master it all and leave my mark! 🚀<br>
+#  About Me:
+🔭 I’m currently working on Digital Forensics labs and practicing penetration testing on Kali Linux 🐉<br> I’m currently learning Offensive Security, Ethical Hacking, Linux internals, and Web Development to better read source code 🌐<br> Sometimes I feel like a kid who accidentally wandered into a VIP room full of tech giants,but I’m determined to master it all and leave my mark! <br>
 
 
 # 💻 Tech Stack:
