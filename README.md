@@ -1,4 +1,4 @@
-### 👋 Hi, I'm Cyberbiba
+### 👋 Hi, I'm Cybiba
 
 Cybersecurity enthusiast <br> Sometimes I feel like a kid who accidentally wandered into a VIP room full of tech giants, but I’m determined to master it all and leave my mark!
 
