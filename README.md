@@ -1,7 +1,6 @@
 ### 👋 Hi, I'm Cyberbiba
 
-Cybersecurity enthusiast focused on **Offensive Security**, **Digital Forensics**, and **Ethical Hacking** 🐉  
-Currently sharpening my skills in **Python** automation, **Kali Linux**, and web security while contributing to Open Source projects 🔍<br> Sometimes I feel like a kid who accidentally wandered into a VIP room full of tech giants, but I’m determined to master it all and leave my mark!
+Cybersecurity enthusiast <br> Sometimes I feel like a kid who accidentally wandered into a VIP room full of tech giants, but I’m determined to master it all and leave my mark!
 
 
 # 💻 Tech Stack:
