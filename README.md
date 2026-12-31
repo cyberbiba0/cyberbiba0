@@ -10,9 +10,6 @@ Cybersecurity enthusiast <br> Sometimes I feel like a kid who accidentally wande
 ![](https://streak-stats.demolab.com/?user=cyberbiba0&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=cyberbiba0&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=cyberbiba0&limit=5&theme=one_dark_pro&combine_all_yearly_contributions=true)
-
 ---
 [![](https://komarev.com/ghpvc/?username=cyberbiba0&icon=0&color=blueviolet)](https://visitcount.itsvg.in)
 
