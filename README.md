@@ -18,7 +18,6 @@ Single-file, zero-dependency CLI that turns Burp Suite traffic into platform-rea
 - **Merged** — [KonstantinStarovoytov/kitden #426](https://github.com/KonstantinStarovoytov/kitten/pull/426)
 - **Merged** — michelzissa/genset-trace (2 commits)
 - **First PR** — Sentrix-Group/srsendd: fix(android) Indonesian strings
-- **Open** — [vavkamil/awesome-bugbounty-tools #200](https://github.com/vavkamil/awesome-bugbounty-tools/pull/200)
 
 ---
 [![](https://komarev.com/ghpvc/?username=cyberbiba0&icon=0&color=blueviolet)](https://visitcount.itsvg.in)
