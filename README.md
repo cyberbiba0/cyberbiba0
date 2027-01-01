@@ -4,10 +4,6 @@ Cybersecurity enthusiast <br> Sometimes I feel like a kid who accidentally wande
 
 ```
 ┌──(root㉿kali)-[~]
-└─# whoami
-you are the queen!
-
-┌──(root㉿kali)-[~]
 └─# sudo --love-me
 sudo: you are already root.
 sudo: love granted without elevation — it was never a permission issue.
