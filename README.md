@@ -25,11 +25,6 @@ sudo: love granted without elevation — it was never a permission issue.
 Single-file, zero-dependency CLI that turns Burp Suite traffic into platform-ready reports — with optional **local-only AI** (Ollama) and automatic secret redaction.
 ![report preview](https://raw.githubusercontent.com/cyberbiba0/vulndraft/main/assets/report_preview.png)
 
-## 🤝 Open Source Track
-- **Merged** — [KonstantinStarovoytov/kitden #426](https://github.com/KonstantinStarovoytov/kitten/pull/426)
-- **Merged** — michelzissa/genset-trace (2 commits)
-- **First PR** — Sentrix-Group/srsendd: fix(android) Indonesian strings
-
 ---
 [![](https://komarev.com/ghpvc/?username=cyberbiba0&icon=0&color=blueviolet)](https://visitcount.itsvg.in)
 
